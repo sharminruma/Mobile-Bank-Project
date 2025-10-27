@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="bg-slate-800">
+<section class="max-w-md min-h-screen mx-auto py-20 bg-gray-100">
+    <header>
+
+        <nav class="flex justify-around item-center">
+               <img class="w-16" src="./assets/Group.png" alt="">
+
+               <div>
+                <h1 class="text-3xl font-bold">$4500</h1>
+                <p class="border rounded p-1">Available Balance</p>
+               </div>
+               <button class="btn">LogOut</button>
+
+        </nav>
+
+        <section class="mt-10">
+            <h1 class="text-2xl font-bold">🔥 Welcome to Payooo!</h1>
+            <p>Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+
+            <!-- cards -->
+         <div class="cards grid grid-cols-3 mt-10 gap-4">
+            <div class="border cursor-pointer rounded-sm p-4 text-center">
+                <img class="w-8 mx-auto" src="./assets/wallet1.png" alt="">
+                <h3>Add money</h3>
+            </div>
+        
+            <div class="border rounded-sm p-2 text-center">
+                <img class="w-8 mx-auto" src="./assets/money1.png" alt="">
+                <h3>Cashout</h3>
+            </div>
+        
+            <div class="border rounded-sm p-2 text-center">
+                <img class="w-8 mx-auto" src="./assets/purse1.png" alt="">
+                <h3>Transfer Money</h3>
+            </div>
+            <div class="border rounded-sm p-2 text-center">
+                <img class="w-8 mx-auto" src="./assets/money1.png" alt="">
+                <h3>Pay Bill</h3>
+            </div>
+            <div class="border rounded-sm p-2 text-center">
+                <img class="w-8 mx-auto" src="./assets/bonus1.png" alt="">
+                <h3>Get Bonus</h3>
+            </div>
+             <div class="border rounded-sm p-2 text-center">
+                <img class="w-8 mx-auto" src="./assets/transaction1.png" alt="">
+                <h3>Transction money</h3>
+            </div>
+            
+         </div>
+
+         <section>
+            <h1>Add Money</h1>
+
+            <div class="">
+  <div class="hero-content flex-col lg:flex-row-reverse">
+    <div class="text-center lg:text-left">
+     
+    </div>
+    <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+      <div class="card-body">
+        <legend>Select Bank</legend>
+        <select class="select select-ghost">
+  <option disabled selected>Select Bank</option>
+  <option value="Bkash">Bkash </option>
+  <option value="Nagad">Nagad</option>
+  <option value="DBBL">DBBL</option>
+</select>
+       <fieldset class="fieldset">
+          <label class="label">Account Number</label>
+          <input value="01701701701" type="number" id="account-number" length="11" class="input" placeholder="Enter your number" required />
+          <label class="label">Amount</label>
+          <input  type="number" id="amount" length="11" class="input" placeholder="Enter your amout" required />
+          <label class="label">Pin</label>
+          <input id="pin" type="password" class="input" placeholder="Password" required />
+          <div><a class="link link-hover">Forgot pin?</a></div>
+          <button id="login-btn" class="btn btn-neutral bg-sky-700 border-none mt-4">ADD Money</button>
+        </fieldset>
+      </div>
+    </div>
+  </div>
+</div>
+         </section>
+        </section>
+        
+    </header>
+
+</section>
+<script type="module" src="./script/addMoney.js"></script>
+</body>
+</html>
