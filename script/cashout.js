@@ -18,6 +18,7 @@ document.getElementById('cashout-btn').addEventListener('click', function(event)
  
     const newBalance = mainBalance - cashOutmoney;
     document.getElementById('main_balance').innerText = newBalance;
+   
 
     alert('Cashout Successful!');
 });

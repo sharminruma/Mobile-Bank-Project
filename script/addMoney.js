@@ -12,6 +12,7 @@ document.getElementById('add-btn').addEventListener('click', function(event) {
   if (pin === '1234') {
     const sum = convertAmount + convertBalance;
     document.getElementById('main_balance').innerText = sum;
+   
   } else {
     alert('Wrong information');
   }
