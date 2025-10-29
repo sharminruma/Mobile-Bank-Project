@@ -8,11 +8,20 @@
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
 </head>
-<body class="bg-slate-800">
-<section class="max-w-md min-h-screen mx-auto py-20 bg-gray-100">
+<body class=" ">
+<section class="max-w-md  mx-auto py-20 bg-gray-100">
+
+   <nav>
+          <img src="./assets/cashorbit.png" alt="">
+        </nav>
     <header>
 
-        <nav class="flex justify-around item-center">
+
+      <section class="">
+
+        
+       
+          <nav class="flex justify-around item-center">
                <img class="w-16" src="./assets/Group.png" alt="">
 
                <div>
@@ -23,6 +32,8 @@
                 <div id="logout-message" class="text-center text-green-400 text-xl mt-4 font-bold"></div>
 
         </nav>
+       
+      </section>
 
         <section class="mt-10"   >
             <h1 class="text-2xl font-bold">🔥 Welcome to CashOrbit!</h1>
@@ -30,34 +41,34 @@
 
             <!-- cards -->
          <div class="cards grid grid-cols-3 mt-10 gap-4">
-           <div id="add-money-box" class="border cursor-pointer rounded-sm p-4 text-center">
+           <div id="add-money-box" class="bg-slate-400  card shadow-md border-none  cursor-pointer rounded-md p-4 text-center">
 
                 <img class="w-8 mx-auto" src="./assets/wallet1.png" alt="">
-                <h3>Add money</h3>
+                <h3 class="font-bold">Add money</h3>
             </div>
         
-           <div id="cashout-box" class="border cursor-pointer rounded-sm p-2 text-center">
+           <div id="cashout-box" class="bg-slate-400  card shadow-md border-none  cursor-pointer rounded-md p-4 text-center">
 
                 <img class="w-8 mx-auto" src="./assets/money1.png" alt="">
-                <h3>Cashout</h3>
+                <h3 class="font-bold">Cashout</h3>
             </div>
         
-            <div class="border rounded-sm p-2 text-center  " id="send-now-box">
+            <div class="bg-slate-400  card shadow-md border-none  cursor-pointer rounded-md p-4 text-center " id="send-now-box">
                 <img class="w-8 mx-auto" src="./assets/purse1.png" alt="">
-                <h3>Transfer Money</h3>
+                <h3 class="font-bold">Transfer Money</h3>
             </div>
-            <div id="pay-bill-now" class="border rounded-sm p-2 text-center">
+            <div id="pay-bill-now" class="bg-slate-400  card shadow-md border-none  cursor-pointer rounded-md p-4 text-center">
                 <img class="w-8 mx-auto" src="./assets/money1.png" alt="">
-                <h3>Pay Bill</h3>
+                <h3 class="font-bold">Pay Bill</h3>
             </div>
-            <div id="get-bonus-box" class="border rounded-sm p-2 text-center cursor-pointer">
+            <div id="get-bonus-box" class="bg-slate-400  card shadow-md border-none  cursor-pointer rounded-md p-4 text-center">
   <img class="w-8 mx-auto" src="./assets/bonus1.png" alt="">
-  <h3>Get Bonus</h3>
+  <h3 class="font-bold">Get Bonus</h3>
 </div>
 
-<div id="transaction-box" class="border rounded-sm p-2 text-center cursor-pointer">
+<div id="transaction-box" class="bg-slate-400  card shadow-md border-none  cursor-pointer rounded-md p-4 text-center">
   <img class="w-8 mx-auto" src="./assets/transaction1.png" alt="">
-  <h3>Transaction Money</h3>
+  <h3 class="font-bold">Transaction History</h3>
 </div>
             
          </div>
